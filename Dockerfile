@@ -5,7 +5,7 @@ ARG APP_UID=1000 \
     APP_GID=1000
 
 # foreign images
-FROM litestream/litestream:0.5.20 AS litestream
+FROM litestream/litestream:0.5.21 AS litestream
 FROM ghcr.io/pocket-id/pocket-id:v2.19.3-distroless AS pocket-id
 
 
